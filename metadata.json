@@ -1,0 +1,8 @@
+{
+  "name": "Meridian Price",
+  "description": "International Product Price Tracker with multi-currency support, interactive price history charts, cross-store price comparison, and target price tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
